@@ -1,147 +1,154 @@
 export default function Home() {
   return (
-    <main className="max-w-7xl mx-auto px-6 py-20 space-y-32">
+    <main className="bg-[#0B0F19] text-white">
+      <div className="max-w-7xl mx-auto px-6 py-24 space-y-40">
 
-      {/* HERO */}
-      <section className="text-center space-y-6">
-        <h1 className="text-4xl md:text-6xl font-bold tracking-tight">
-          Build Brands. Scale Digitally.
-        </h1>
-        <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-          SocialGradeup is a digital marketing platform offering social media
-          management, content creation, brand promotions, and web development.
-        </p>
-      </section>
+        {/* HERO */}
+        <section id="hero" className="text-center space-y-6 scroll-mt-24">
+          <p className="text-sm uppercase tracking-widest text-cyan-400">
+            Engineering Digital Growth
+          </p>
 
-      {/* SERVICES */}
-      <section id="services" className="space-y-12 scroll-mt-24">
-        <h2 className="text-3xl font-semibold text-center">Our Services</h2>
+          <h1 className="text-4xl md:text-6xl font-bold tracking-tight">
+            Build Brands. <br className="hidden md:block" />
+            Scale Digitally.
+          </h1>
 
-        <div className="grid md:grid-cols-3 gap-8">
-          {[
-            "Social Media Management",
-            "Video Editing & Reels",
-            "Graphic Designing",
-            "Corporate Video & Photo Shoots",
-            "Brand Promotions & Campaigns",
-            "Web Development Solutions",
-          ].map((service) => (
-            <div key={service} className="p-6 border rounded-xl">
-              <h3 className="font-semibold text-lg">{service}</h3>
-              <p className="text-gray-600 mt-2">
-                Result-focused solutions designed to increase visibility,
-                trust, and conversions.
-              </p>
-            </div>
-          ))}
-        </div>
-      </section>
+          <p className="text-lg text-gray-400 max-w-3xl mx-auto">
+            SocialGradeup is a tech-driven digital production house delivering
+            scalable marketing, content, and web solutions.
+          </p>
 
-      {/* WHY US */}
-      <section id="why" className="space-y-12 text-center scroll-mt-24">
-        <h2 className="text-3xl font-semibold">Why SocialGradeup</h2>
-
-        <div className="grid md:grid-cols-3 gap-8">
-          <div>
-            <h3 className="font-semibold">Strategy First</h3>
-            <p className="text-gray-600 mt-2">
-              We build digital strategies aligned with real business goals.
-            </p>
+          <div className="flex justify-center gap-4 pt-6">
+            <a href="#products" className="px-8 py-3 rounded-xl bg-cyan-500 text-black font-medium hover:bg-cyan-400">
+              View Products
+            </a>
+            <a href="#contact" className="px-8 py-3 rounded-xl border border-white/20 hover:border-cyan-400">
+              Work With Us
+            </a>
           </div>
-          <div>
-            <h3 className="font-semibold">Creative + Technical</h3>
-            <p className="text-gray-600 mt-2">
-              Content, design, and technology under one roof.
-            </p>
+        </section>
+
+        {/* SERVICES */}
+        <section id="services" className="space-y-16 scroll-mt-24">
+          <h2 className="text-3xl font-semibold text-center">Our Services</h2>
+
+          <div className="grid md:grid-cols-3 gap-8">
+            {[
+              "Social Media Management",
+              "Video Editing & Reels",
+              "Graphic Designing",
+              "Corporate Video & Photo Shoots",
+              "Brand Promotions & Campaigns",
+              "Web Development Solutions",
+            ].map((service) => (
+              <div
+                key={service}
+                className="p-6 rounded-2xl bg-white/5 border border-white/10 hover:border-cyan-400 transition"
+              >
+                <h3 className="font-semibold text-lg">{service}</h3>
+                <p className="text-gray-400 mt-2">
+                  Result-driven solutions built for scale.
+                </p>
+              </div>
+            ))}
           </div>
-          <div>
-            <h3 className="font-semibold">Growth Focused</h3>
-            <p className="text-gray-600 mt-2">
-              Everything we do is optimized for reach, engagement, and ROI.
-            </p>
+        </section>
+
+        {/* PRODUCTS */}
+        <section id="products" className="space-y-16 scroll-mt-24 text-center">
+          <h2 className="text-3xl font-semibold">Our Products</h2>
+
+          <p className="text-gray-400 max-w-3xl mx-auto">
+            Free, fast, and practical tools built for everyone. No signup. No cost.
+          </p>
+
+          <div className="grid md:grid-cols-3 gap-8">
+            {[
+              { name: "QR Code Generator", status: "Coming Soon" },
+              { name: "Certificate Generator", status: "Coming Soon" },
+              { name: "More Free Tools", status: "In Progress" },
+            ].map((product) => (
+              <div
+                key={product.name}
+                className="p-6 rounded-2xl bg-white/5 border border-white/10"
+              >
+                <h3 className="font-semibold">{product.name}</h3>
+                <p className="text-sm text-cyan-400 mt-2">
+                  {product.status}
+                </p>
+              </div>
+            ))}
           </div>
-        </div>
-      </section>
+        </section>
 
-      {/* PROCESS */}
-      <section id="process" className="space-y-12 text-center scroll-mt-24">
-        <h2 className="text-3xl font-semibold">How We Work</h2>
+        {/* PORTFOLIO */}
+        <section id="portfolio" className="space-y-16 scroll-mt-24 text-center">
+          <h2 className="text-3xl font-semibold">Our Portfolio</h2>
 
-        <div className="grid md:grid-cols-4 gap-6">
-          {["Understand", "Plan", "Execute", "Scale"].map((step) => (
-            <div key={step} className="p-6 border rounded-xl font-medium">
-              {step}
-            </div>
-          ))}
-        </div>
-      </section>
+          <p className="text-gray-400 max-w-3xl mx-auto">
+            A snapshot of brands, campaigns, and digital solutions we’ve worked on.
+          </p>
 
-      {/* CONTACT */}
-      <section id="contact" className="text-center space-y-6 border-t pt-24 scroll-mt-24">
-        <h2 className="text-3xl font-semibold">
-          Ready to Grow Your Brand?
-        </h2>
-        <p className="text-gray-600">
-          Let’s build a digital presence that actually works.
-        </p>
-        <a
-          href="tel:+918088576209"
-          className="inline-block px-8 py-3 bg-indigo-600 text-white rounded-lg font-medium hover:bg-indigo-700"
+          <div className="grid grid-cols-2 md:grid-cols-3 gap-6">
+            {[1, 2, 3, 4, 5, 6].map((item) => (
+              <div
+                key={item}
+                className="aspect-square rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-gray-500 text-sm"
+              >
+                Work Preview
+              </div>
+            ))}
+          </div>
+        </section>
+
+        {/* CLIENTS */}
+        <section id="clients" className="space-y-16 scroll-mt-24 text-center">
+          <h2 className="text-3xl font-semibold">Our Clients</h2>
+
+          <p className="text-gray-400 max-w-3xl mx-auto">
+            Trusted by startups, businesses, creators, and organizations.
+          </p>
+
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
+            {["Client A", "Client B", "Client C", "Client D"].map((client) => (
+              <div
+                key={client}
+                className="h-20 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-gray-500 text-sm"
+              >
+                {client}
+              </div>
+            ))}
+          </div>
+        </section>
+
+        {/* CTA */}
+        <section
+          id="contact"
+          className="text-center space-y-6 border-t border-white/10 pt-24 scroll-mt-24"
         >
-          Call / WhatsApp
-        </a>
-      </section>
+          <h2 className="text-3xl font-semibold">
+            Ready to Grow Your Brand?
+          </h2>
 
-      {/* PORTFOLIO */}
-<section id="portfolio" className="space-y-12 scroll-mt-24">
-  <h2 className="text-3xl font-semibold text-center">
-    Our Portfolio
-  </h2>
+          <p className="text-gray-400">
+            Let’s build something scalable, practical, and real.
+          </p>
 
-  <p className="text-center text-gray-600 max-w-3xl mx-auto">
-    A glimpse of brands, creatives, videos, and digital solutions we’ve worked on.
-  </p>
+          <a
+            href="tel:+918088576209"
+            className="inline-block px-8 py-3 rounded-xl bg-cyan-500 text-black font-medium hover:bg-cyan-400"
+          >
+            Call / WhatsApp
+          </a>
+        </section>
 
-  <div className="grid grid-cols-2 md:grid-cols-3 gap-6">
-    {[1, 2, 3, 4, 5, 6].map((item) => (
-      <div
-        key={item}
-        className="aspect-square border rounded-xl flex items-center justify-center text-gray-400 text-sm"
-      >
-        Work Preview
+        {/* FOOTER */}
+        <footer className="text-center text-sm text-gray-500 pt-12">
+          © {new Date().getFullYear()} SocialGradeup. All rights reserved.
+        </footer>
+
       </div>
-    ))}
-  </div>
-</section>
-
-{/* CLIENTS */}
-<section id="clients" className="space-y-12 scroll-mt-24">
-  <h2 className="text-3xl font-semibold text-center">
-    Our Clients
-  </h2>
-
-  <p className="text-center text-gray-600 max-w-3xl mx-auto">
-    Trusted by businesses, startups, organizations, and personal brands.
-  </p>
-
-  <div className="grid grid-cols-2 md:grid-cols-4 gap-6 items-center">
-    {["Client A", "Client B", "Client C", "Client D"].map((client) => (
-      <div
-        key={client}
-        className="h-20 border rounded-xl flex items-center justify-center text-gray-500 text-sm"
-      >
-        {client}
-      </div>
-    ))}
-  </div>
-</section>
-
-
-      {/* FOOTER */}
-      <footer className="text-center text-sm text-gray-500 pt-12">
-        © {new Date().getFullYear()} SocialGradeup. All rights reserved.
-      </footer>
-
     </main>
   );
 }

@@ -21,10 +21,12 @@ export default function Header() {
 
         {/* Desktop Navigation */}
         <nav className="hidden md:flex gap-6 text-sm text-gray-600">
-          <a href="#services" className="hover:text-gray-900">Services</a>
-          <a href="#portfolio" className="hover:text-gray-900">Portfolio</a>
-          <a href="#clients" className="hover:text-gray-900">Clients</a>
-          <a href="#contact" className="hover:text-gray-900">Contact</a>
+         <a href="#services">Services</a>
+<a href="#products">Products</a>
+<a href="#portfolio">Portfolio</a>
+<a href="#clients">Clients</a>
+<a href="#contact">Contact</a>
+
         </nav>
 
         {/* CTA */}
