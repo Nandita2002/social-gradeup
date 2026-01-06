@@ -7,4 +7,19 @@ body {
   margin: 0;
   padding: 0;
   scroll-behavior: smooth;
+
+  .reveal {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+  }
+
+  .reveal-visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  section {
+    scroll-margin-top: 96px;
+  }
 }
